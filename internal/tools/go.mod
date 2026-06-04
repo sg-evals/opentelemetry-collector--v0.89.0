@@ -1,9 +1,9 @@
 module go.opentelemetry.io/collector/internal/tools
 
-go 1.20
+go 1.24
 
 require (
-	github.com/a8m/envsubst v1.4.2
+	github.com/a8m/envsubst v1.4.3
 	github.com/atombender/go-jsonschema v0.13.0
 	github.com/client9/misspell v0.3.4
 	github.com/golangci/golangci-lint v1.55.2
